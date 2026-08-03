@@ -12,6 +12,28 @@
 /* --- Co-Curricular Activities Section Styling --- */
 
 /* 1. Wrapper to hold the cards */
+/* CSS for the Credential Button */
+.credential-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: transparent;
+    color: #4da8da; /* Matches the blue from your screenshot */
+    border: 1px solid #4da8da;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.credential-btn:hover {
+    background-color: #4da8da;
+    color: #121212; /* Dark color for text on hover */
+    box-shadow: 0 0 10px rgba(77, 168, 218, 0.4);
+}
 .activities-wrapper {
     display: flex;
     flex-direction: column;
